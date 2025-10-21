@@ -1,0 +1,194 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 85vh;
+  background: radial-gradient(circle at 60% 40%, #3a2d91 0%, #2d1b4d 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 480px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(255, 255, 255, 0.18);
+  padding: 32px 32px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 30vh;
+}
+
+h1 {
+  text-align: left;
+  color: #1a2352;
+  font-weight: 700;
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: #d2d2d2;
+  border-radius: 40px;
+  padding: 0px 0px 0px 20px;
+  margin-bottom: 10px;
+  height: 3.3rem;
+}
+input[type="text"] {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1.08rem;
+  padding: 14px 0;
+  border-radius: 40px;
+  color: #1a2352;
+  letter-spacing: 1.5px;
+}
+
+input[type="text"]::placeholder {
+  color: #6c6c6c;
+  font-size: 1.08rem;
+  letter-spacing: 1.2px;
+}
+button {
+  height: 100%;
+  background: #f40;
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(255, 107, 95, 0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+  margin-left: 8px;
+  width: 9rem;
+}
+button:hover {
+  background: #ff6f00;
+  box-shadow: 0 4px 16px rgba(255, 107, 95, 0.12);
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 0 18px 0 0;
+  min-height: 48px;
+  box-shadow: 0 1px 4px rgba(44, 34, 84, 0.04);
+  transition: background 0.2s;
+  position: relative;
+}
+.task-item.completed {
+  background: #fff;
+  opacity: 1;
+}
+.check-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #e0e0e0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.check-btn.checked {
+  background: #ff6b5f;
+  border-color: #ff6b5f;
+}
+.check-btn .checkmark {
+  display: none;
+  color: #fff;
+  font-size: 1.2rem;
+}
+.check-btn.checked .checkmark {
+  display: block;
+}
+.task-text {
+  flex: 1;
+  font-size: 1.08rem;
+  color: #1a2352f7;
+  cursor: pointer;
+  transition: color 0.2s;
+  margin-right: 12px;
+  letter-spacing: 1.1px;
+  font-weight: 501;
+}
+.task-text.completed {
+  text-decoration: line-through;
+  color: #848484;
+}
+.delete-btn {
+  background: none;
+  border: none;
+  width: 32px;
+  color: #000c;
+  font-size: 1.6rem;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: color 0.2s;
+  font-weight: bold;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.delete-btn:hover {
+  color: #131313;
+    cursor: pointer;
+    background: #8a8a8a;
+}
+
+@media (max-width: 600px) {
+
+  .container {
+    width: 85%;
+    padding: 15px 14px;
+  }
+  .input-row {
+    padding: 2px 2px 2px 16px;
+  }
+
+  .input-row {
+    height: 3.1rem;
+  }
+  input[type="text"],
+  button {
+    font-size: 0.95rem;
+    padding: 0px;
+  }
+  .task-item {
+    padding: 0 19px 0 0;
+    min-height: 40px;
+  }
+  .check-btn {
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+  }
+}
